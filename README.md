@@ -159,4 +159,15 @@ The goal is to evaluate system behavior under different load conditions to ident
 | `No HTTP Response` | Request timeout |
 | `Socket Exception` | Network-level connection failure |
 
+##  Live Performance Reports
+
+View the generated Apache JMeter HTML dashboards online:
+
+- [Load Test Report](https://mohamedmagddyy.github.io/DummyJSON-Performance-Testing/reports/Load_Test/)
+- [Stress Test Report](https://mohamedmagddyy.github.io/DummyJSON-Performance-Testing/reports/Stress_Test/)
+- [Spike Test Report](https://mohamedmagddyy.github.io/DummyJSON-Performance-Testing/reports/Spike_Test/)
+- [Capacity Test Report](https://mohamedmagddyy.github.io/DummyJSON-Performance-Testing/reports/Capacity_Test/)
+
+> These reports were generated using Apache JMeter's HTML Dashboard feature and provide detailed metrics including APDEX, throughput, response times, and error analysis.
+
 
